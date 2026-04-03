@@ -17,7 +17,7 @@ const Home = () => {
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.2, duration: 0.8 }}
           >
-            Hi, I'm [Your Name]
+            Hi, I'm SUMAN KISHORE BEHERA
           </motion.h1>
           <motion.p
             initial={{ y: -50, opacity: 0 }}
